@@ -1,0 +1,49 @@
+{
+  "name": "@plandalf/nuxt",
+  "version": "1.0.0",
+  "description": "Plandalf Checkouts and Deadline timers for Nuxt 4",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "nuxt",
+    "nuxt-module",
+    "plandalf",
+    "checkout"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/types.d.mts",
+      "import": "./dist/module.mjs"
+    }
+  },
+  "main": "./dist/module.mjs",
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "prepack": "nuxt-module-build build",
+    "dev": "nuxt dev playground --port 18921",
+    "dev:prepare": "nuxt-module-build prepare && nuxt prepare playground",
+    "typecheck": "npm run dev:prepare && vue-tsc --noEmit && vue-tsc --noEmit -p playground",
+    "lint": "eslint .",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@nuxt/kit": "^4.7.1"
+  },
+  "peerDependencies": {
+    "nuxt": "^4.7.1"
+  },
+  "devDependencies": {
+    "@nuxt/eslint-config": "^1.17.0",
+    "@nuxt/module-builder": "^1.0.4",
+    "@nuxt/schema": "^4.7.1",
+    "@types/node": "^24",
+    "eslint": "^10.12.0",
+    "nuxt": "4.7.1",
+    "typescript": "^5.9.3",
+    "vue-router": "^5.7.6",
+    "vue-tsc": "^3.3.12"
+  }
+}
