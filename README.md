@@ -4,13 +4,13 @@ Add a Buy button, an inline Checkout or a Deadline timer to a Nuxt 4.7.1+ app on
 
 ## Install
 
-Until npm publication, download `plandalf-nuxt-1.0.0.tgz` from the [latest release](https://github.com/plandalf/plandalf-nuxt/releases/latest) and run this from your app directory with the file there.
+Run this in your app directory.
 
 ```sh
-npm install ./plandalf-nuxt-1.0.0.tgz
+npm install @plandalf/nuxt
 ```
 
-After publication, use `npx nuxi module add @plandalf/nuxt`. Keep one module entry in `nuxt.config.ts` and remove any separate Plandalf script tag.
+You can also use `npx nuxi module add @plandalf/nuxt`. Keep one module entry in `nuxt.config.ts` and remove any separate Plandalf script tag.
 
 ```ts
 export default defineNuxtConfig({
